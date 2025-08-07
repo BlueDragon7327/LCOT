@@ -1,0 +1,2 @@
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Release\net9.0\win-x64\publish\LunarOfflineTool.pdb
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Release\net9.0\win-x64\publish\LunarOfflineTool.exe

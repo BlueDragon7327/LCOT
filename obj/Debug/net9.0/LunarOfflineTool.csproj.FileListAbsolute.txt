@@ -1,0 +1,17 @@
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\LunarOfflineTool.exe
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\LunarOfflineTool.deps.json
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\LunarOfflineTool.runtimeconfig.json
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\LunarOfflineTool.dll
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\LunarOfflineTool.pdb
+C:\Users\aarda\Desktop\LunarOfflineTool\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.csproj.AssemblyReference.cache
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.AssemblyInfoInputs.cache
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.AssemblyInfo.cs
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.csproj.CoreCompileInputs.cache
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOff.44A2247F.Up2Date
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.dll
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\refint\LunarOfflineTool.dll
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.pdb
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\LunarOfflineTool.genruntimeconfig.cache
+C:\Users\aarda\Desktop\LunarOfflineTool\obj\Debug\net9.0\ref\LunarOfflineTool.dll
